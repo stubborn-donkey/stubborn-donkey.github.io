@@ -30,7 +30,7 @@
 <tr><th>언제</th><th>모으는 정보</th></tr>
 <tr><td>게임을 할 때<br>(플레이 기록)</td><td>판을 시작한 시각과 결과(깸/실패), 걸린 시간, 다시 하기·힌트 횟수, 도미노를 놓은 자리, 점수, 도달한 단계, 도전 모드에서 만들어진 맵, 메이트 아레나에서 풀거나 만든 맵의 번호와 결과. 게임을 처음 켤 때 무작위로 만든 <b>기기 번호</b>, 게임 버전, 운영체제 종류(Android/Web)가 함께 붙습니다.</td></tr>
 <tr><td>웹 버전이 멈췄을 때<br>(오류 기록)</td><td>시각, 오류 종류, 게임 안에서 고장 난 자리의 번호, 하던 판과 마지막 동작, 기기 번호, 브라우저 종류(예: 크롬, 삼성 인터넷). 오류 문장 원문, 화면, 방문한 주소는 모으지 않습니다.</td></tr>
-<tr><td>순위나 맵 공개를 쓸 때</td><td>무작위로 만든 <b>로그인 번호</b>, 닉네임, 도전 모드의 점수와 단계, 위클리 메이트의 점수·부순 말 수·도미노 수·배치, 공개한 맵과 올린 시각, 신고한 맵의 번호. 구글 로그인을 하지 않아도 만들어집니다.</td></tr>
+<tr><td>순위나 맵 공개를 쓸 때</td><td>무작위로 만든 <b>로그인 번호</b>, 닉네임, 도전 모드의 점수와 단계, 위클리 메이트의 점수·부순 말 수·도미노 수·배치, 공개한 맵과 올린 시각, 신고한 맵이나 사용자의 번호. 구글 로그인을 하지 않아도 만들어집니다.</td></tr>
 <tr><td>구글로 로그인할 때<br>(선택)</td><td>구글 계정의 이메일 주소, 이름, 프로필 사진 주소가 Google Firebase의 로그인 명단에 저장됩니다. 게임 화면이나 순위에는 나오지 않습니다. 다시 설치해도 이어서 할 수 있도록 게임 진행 기록, 만든 맵, 닉네임도 서버에 보관합니다.</td></tr>
 <tr><td>서버에 접속할 때</td><td>IP 주소와 브라우저·기기 종류 같은 접속 정보를 서버를 운영하는 Google과 GitHub가 보안을 위해 기록할 수 있습니다.</td></tr>
 </table>
@@ -41,12 +41,12 @@
 <li>도전 순위와 위클리 메이트 순위: 닉네임과 점수, 단계, 부순 말 수, 도미노 수. 위클리 메이트의 배치는 그 주가 끝난 뒤에 공개됩니다.</li>
 <li>모두의 맵: 닉네임, 맵, 맵 이름, 성공한 사람 수</li>
 </ul>
-<p>이 정보는 무작위 로그인 번호와 함께 인터넷에 공개됩니다. 닉네임과 맵 이름에 실명이나 연락처를 쓰지 마세요.</p>
+<p>이 정보는 무작위 로그인 번호와 함께 인터넷에 공개됩니다. 닉네임과 맵 이름에 실명이나 연락처를 쓰지 마세요. 지켜야 할 것은 <a href="/terms/domino-mate/">이용 규칙</a>에 있습니다.</p>
 
 <h2>3. 쓰는 곳</h2>
 <ul>
 <li>플레이 기록과 오류 기록: 판의 난이도를 고치고 오류를 찾기</li>
-<li>순위와 맵 정보: 순위표와 모두의 맵 보여 주기, 신고된 맵 숨기기</li>
+<li>순위와 맵 정보: 순위표와 모두의 맵 보여 주기, 신고된 맵과 닉네임 관리하기</li>
 <li>구글 로그인 정보: 같은 사람인지 확인하고 진행 기록 되찾아 주기, 삭제 요청 처리하기</li>
 </ul>
 <p>광고에 쓰거나 다른 회사에 팔지 않습니다.</p>
@@ -63,7 +63,7 @@
 <ul>
 <li>플레이 기록과 오류 기록: 모은 날부터 최대 2년</li>
 <li>구글 로그인 정보, 순위, 공개한 맵, 보관한 진행 기록: 이용자가 지울 때까지. 지우면 바로 서버에서 사라지며, Google의 백업에 남은 로그인 정보는 180일 안에 지워집니다.</li>
-<li>맵 신고 기록(맵 번호와 신고한 사람의 로그인 번호): 거짓 신고를 막기 위해 계정을 지운 뒤에도 최대 2년</li>
+<li>신고 기록(신고된 맵이나 사용자의 번호와 신고한 사람의 로그인 번호): 거짓 신고를 막기 위해 계정을 지운 뒤에도 최대 2년</li>
 </ul>
 
 <h2 id="delete">6. 지우는 방법</h2>
@@ -97,7 +97,7 @@
 <tr><th>When</th><th>What</th></tr>
 <tr><td>When you play<br>(gameplay records)</td><td>Time a level was started and its result (clear/fail), time taken, retries and hints used, where dominoes were placed, score, stage reached, maps generated in Challenge mode, and the ID and result of maps you play or make in Mate Arena. Each record carries a random <b>device number</b> created when the game first starts, the game version and the operating system type (Android/Web).</td></tr>
 <tr><td>When the web version freezes<br>(error records)</td><td>The time, type of error, numbers showing where in the game it failed, the level and last action, the device number and browser type (e.g. Chrome, Samsung Internet). We do not collect the original error text, your screen or the addresses you visit.</td></tr>
-<tr><td>When you use rankings or share maps</td><td>A random <b>sign-in number</b>, your nickname, your Challenge score and stage, your Weekly Mate score, pieces broken, domino count and layout, maps you share and when, and the ID of any map you report. This applies even without Google sign-in.</td></tr>
+<tr><td>When you use rankings or share maps</td><td>A random <b>sign-in number</b>, your nickname, your Challenge score and stage, your Weekly Mate score, pieces broken, domino count and layout, maps you share and when, and the ID of any map or player you report. This applies even without Google sign-in.</td></tr>
 <tr><td>When you sign in with Google<br>(optional)</td><td>Your Google account's email address, name and profile photo address are stored in Google Firebase's sign-in list. They are never shown in the game or rankings. So you can continue after reinstalling, your game progress, the maps you made and your nickname are also saved on the server.</td></tr>
 <tr><td>When you connect to the servers</td><td>Google and GitHub, which run the servers, may log connection details such as your IP address and browser or device type for security.</td></tr>
 </table>
@@ -108,12 +108,12 @@
 <li>Challenge and Weekly Mate rankings: nickname, score, stage, pieces broken and domino count. Weekly Mate layouts become public after that week ends.</li>
 <li>Everyone's maps: nickname, the map, its name and how many people cleared it</li>
 </ul>
-<p>This information is public on the internet together with your random sign-in number. Please do not use your real name or contact details in nicknames or map names.</p>
+<p>This information is public on the internet together with your random sign-in number. Please do not use your real name or contact details in nicknames or map names. See the <a href="/terms/domino-mate/#en">Rules</a> for what is allowed.</p>
 
 <h2>3. How we use it</h2>
 <ul>
 <li>Gameplay and error records: to adjust difficulty and find bugs</li>
-<li>Ranking and map information: to show rankings and shared maps, and to hide reported maps</li>
+<li>Ranking and map information: to show rankings and shared maps, and to moderate reported maps and nicknames</li>
 <li>Google sign-in information: to recognize you, restore your progress and handle deletion requests</li>
 </ul>
 <p>We do not use it for advertising or sell it to other companies.</p>
@@ -130,7 +130,7 @@
 <ul>
 <li>Gameplay and error records: up to two years from collection</li>
 <li>Google sign-in information, rankings, shared maps and saved progress: until you delete them. They are removed from the server right away; sign-in information in Google's backups is removed within 180 days.</li>
-<li>Map reports (map ID and the reporter's sign-in number): up to two years, even after the account is deleted, to prevent false reports</li>
+<li>Reports (the ID of the reported map or player and the reporter's sign-in number): up to two years, even after the account is deleted, to prevent false reports</li>
 </ul>
 
 <h2>6. How to delete it</h2>
